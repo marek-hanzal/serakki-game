@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://serakki.dev/">
-    <img src="assets/hero.webp" alt="Serakki" width="640" />
+    <img src="assets/serakki-logo.png" alt="Serakki" width="640" />
   </a>
 </p>
 
